@@ -1,0 +1,12 @@
+amazon-review-word2vec-nlp
+│
+├── dataset
+│   └── Cell_Phones_and_Accessories_5.json
+│
+├── word2vec_training.py
+│
+├── amazon_reviews_word2vec.model
+│
+├── requirements.txt
+│
+└── README.md
